@@ -33,5 +33,7 @@ You can also use Postman to directly write JSON (which is much easier for testin
 
 ## Troubleshooting
 If you get the error “Authentication plugin ‘caching_sha2_password’ cannot be loaded,” then try following the steps described here.
+
 If you run a mysql command and get “command not found,” try setting the path to your mysql bin folder. See the top upvoted response for this stackoverflow post.
+
 If you’d prefer to use the workbench UI or can’t get the command line tools to work try following this stackoverflow post: https://stackoverflow.com/questions/5515745/create-a-new-database-with-mysql-workbench

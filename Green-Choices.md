@@ -4,7 +4,8 @@ https://www.nature.org/greenliving/carboncalculator/index.htm
 ## Table of foods & CO2 equivalent: 
 http://www.greeneatz.com/foods-carbon-footprint.html
 
-## Comparisons of single-use versus reusable products: https://www.portlandoregon.gov/sustainabilityatwork/article/507480 (look at the sources cited for more info to get even more concrete numbers)
+## Comparisons of single-use versus reusable products: 
+https://www.portlandoregon.gov/sustainabilityatwork/article/507480 (look at the sources cited for more info to get even more concrete numbers)
 http://www.worldcentric.org/sustainability/manufacturing/bagasse
 
 If we ask any questions about using reusable items (ceramics, plastics, glass, etc.) we’ll have to extrapolate & assume that they use them the average number of times you’d use that reusable item in order to get meaningful numbers

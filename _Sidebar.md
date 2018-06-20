@@ -1,6 +1,6 @@
 # Design Documents
 
-* [Feature Notes] (/Alatariel42/ultigreen/wiki/Feature-Notes)
+* [Feature Notes](/Alatariel42/ultigreen/wiki/Feature-Notes)
 * [Questionnaire Design](/Alatariel42/ultigreen/wiki/Questionnaire-Design)
 
 # Resources

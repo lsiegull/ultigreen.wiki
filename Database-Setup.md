@@ -1,4 +1,4 @@
-# Pre-Requisites
+## Pre-Requisites
 
 * MySql & MySql Workbench are installed
 

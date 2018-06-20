@@ -2,6 +2,7 @@
 
 * [Feature Notes](/Alatariel42/ultigreen/wiki/Feature-Notes)
 * [Questionnaire Design](/Alatariel42/ultigreen/wiki/Questionnaire-Design)
+* [User Stories](/Alatariel42/ultigreen/wiki/User-Stories)
 
 # Resources
 

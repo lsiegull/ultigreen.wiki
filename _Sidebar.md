@@ -4,4 +4,4 @@
 
 # Resources
 
-[Database Setup](/database-setup)
+[Database Setup](/wiki/database-setup)

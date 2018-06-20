@@ -1,4 +1,7 @@
-DATABASE SETUP
+# Pre-Requisites
+
+* MySql & MySql Workbench are installed
+
 To open mysql command line tools run: sudo mysql --password (when prompted, enter root password you created earlier)
 In mysql command line run create database db_ultigreen; This creates a local instance of the ultigreen database
 In the mysql command line tool enter USE db_ultigreen to select the database 

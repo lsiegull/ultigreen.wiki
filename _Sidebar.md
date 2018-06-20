@@ -4,4 +4,4 @@
 
 # Resources
 
-[Database Setup](/wiki/database-setup)
+[Database Setup](/Alatariel42/ultigreen/wiki/database-setup)
